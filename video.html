@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f9dce8">
+<title>Особенное видео 💗</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    font-family: Georgia, serif;
+    color: #85445f;
+    background: linear-gradient(145deg, #fff1f6, #f8d7e5, #f4c8da);
+}
+
+.card {
+    width: min(100%, 650px);
+    padding: 35px 25px;
+    text-align: center;
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 30px;
+    background: rgba(255,255,255,.65);
+    box-shadow: 0 22px 70px rgba(160,77,112,.16);
+}
+
+.subtitle {
+    color: #98647a;
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(32px, 8vw, 46px);
+    font-weight: normal;
+    color: #a64f75;
+    margin: 15px 0;
+}
+
+.video-container {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #e9c2d2;
+    box-shadow: 0 10px 30px rgba(160,77,112,.15);
+}
+
+video {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.heart {
+    margin-top: 25px;
+    font-size: 25px;
+    color: #d77c9f;
+}
+
+.back {
+    display: inline-block;
+    margin-top: 20px;
+    color: #bd7894;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.back:hover {
+    color: #a64f75;
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+    <div>♡ ✧ ♡</div>
+
+    <h1>Для тебя, Надюш 💗</h1>
+
+    <p class="subtitle">
+        Я приготовил для тебя кое-что особенное...<br>
+        Надеюсь, тебе понравится ❤️
+    </p>
+
+    <div class="video-container">
+        <video controls playsinline preload="metadata">
+            <source src="video.mp4" type="video/mp4">
+            Твой браузер не поддерживает видео.
+        </video>
+    </div>
+
+    <div class="heart">♡</div>
+
+    <a class="back" href="index.html">
+        ← Вернуться к голосовому сообщению
+    </a>
+
+</main>
+
+</body>
+</html>
