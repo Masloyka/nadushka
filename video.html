@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#f9dce8">
-<title>Особенное видео 💗</title>
+<title>Особенное фото 💗</title>
 
 <style>
 * {
@@ -47,7 +47,7 @@ h1 {
     margin: 15px 0;
 }
 
-.video-container {
+.photo-container {
     width: 100%;
     overflow: hidden;
     border-radius: 20px;
@@ -55,10 +55,11 @@ h1 {
     box-shadow: 0 10px 30px rgba(160,77,112,.15);
 }
 
-video {
+.photo-container img {
     display: block;
     width: 100%;
     height: auto;
+    object-fit: cover;
 }
 
 .heart {
@@ -67,17 +68,6 @@ video {
     color: #d77c9f;
 }
 
-.back {
-    display: inline-block;
-    margin-top: 20px;
-    color: #bd7894;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.back:hover {
-    color: #a64f75;
-}
 </style>
 </head>
 
@@ -94,15 +84,11 @@ video {
         Надеюсь, тебе понравится ❤️
     </p>
 
-    <div class="video-container">
-        <video controls playsinline preload="metadata">
-           <source src="./video.mp4" type="video/mp4">
-            Твой браузер не поддерживает видео.
-        </video>
+    <div class="photo-container">
+        <img src="./photo.png" alt="Особенный подарок для тебя">
     </div>
 
     <div class="heart">♡</div>
-
 
 </main>
 
